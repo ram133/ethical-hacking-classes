@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-10",
+  "ethics_reminder": "Always practice only on systems you own or have explicit written permission to test.",
+  "lessons": [
+    {
+      "id": "phase0-ethics",
+      "phase": 0,
+      "title": "Ethics First",
+      "short": "Written authorization is mandatory. Practice only in labs and on systems you control.",
+      "body": "Ethical hacking exists to improve security. Never scan, test, or interact with a system unless you own it or have clear written permission that covers the exact activity. Legal labs and CTF platforms exist so you can learn safely."
+    },
+    {
+      "id": "phase1-networking",
+      "phase": 1,
+      "title": "Networking Fundamentals",
+      "short": "Understand TCP/IP, ports, and common protocols before any tool.",
+      "body": "Almost every attack and defense sits on networking. Learn the OSI and TCP/IP models, IP addressing, ports, and protocols (HTTP, DNS, SMB, SSH). Use Wireshark to see real traffic."
+    },
+    {
+      "id": "phase1-linux",
+      "phase": 1,
+      "title": "Linux Command Line",
+      "short": "Become comfortable navigating, managing permissions, and using basic networking tools on Linux.",
+      "body": "Most security tools run on Linux. Practice file system navigation, permissions, processes, networking commands, and Bash basics until they feel natural."
+    },
+    {
+      "id": "phase3-nmap",
+      "phase": 3,
+      "title": "Nmap Basics",
+      "short": "Nmap is the primary tool for discovering hosts and services — only on authorized targets.",
+      "body": "Learn host discovery, port scanning, service and version detection, and basic NSE scripts. Always restrict scans to systems you are allowed to test."
+    },
+    {
+      "id": "phase4-owasp",
+      "phase": 4,
+      "title": "OWASP Top 10",
+      "short": "Study the current OWASP Top 10 deeply — these are the most common web risks.",
+      "body": "Understand each category (injection, broken access control, XSS, etc.) conceptually and practice them on intentional labs such as PortSwigger Academy and DVWA in your own environment."
+    },
+    {
+      "id": "phase4-burp",
+      "phase": 4,
+      "title": "Web Proxy Tools",
+      "short": "Burp Suite Community (or ZAP/Caido) lets you intercept and modify HTTP traffic in a lab.",
+      "body": "Learn to intercept requests, inspect parameters, and test for common web issues only against authorized or intentionally vulnerable applications."
+    },
+    {
+      "id": "phase6-reporting",
+      "phase": 6,
+      "title": "Professional Reporting",
+      "short": "Findings only have value when clearly documented with impact and remediation.",
+      "body": "Practice writing clear, professional reports: description, severity, evidence, impact, and recommended fixes. This skill is critical for real engagements."
+    },
+    {
+      "id": "phase7-ai",
+      "phase": 7,
+      "title": "AI & LLM Security",
+      "short": "Prompt injection and model risks are now part of modern security work.",
+      "body": "Learn the OWASP Top 10 for LLM Applications and common AI-related attack patterns. Treat AI systems as new attack surface while also using AI as a defensive assistant."
+    }
+  ],
+  "daily_tips": [
+    "Master one tool deeply instead of installing twenty you barely understand.",
+    "Document every lab you complete — your future self (and employers) will thank you.",
+    "Networking and Linux fundamentals remove 80% of beginner confusion.",
+    "Always ask: do I have written permission for this target?",
+    "PortSwigger Web Security Academy is free and excellent for web skills."
+  ]
+}
