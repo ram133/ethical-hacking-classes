@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ram133.github.io/ethical-hacking-classes/sitemap.xml
