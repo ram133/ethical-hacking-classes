@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essential Tools | Ethical Hacking Classes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Ethical<span>Hacking</span>Classes</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="curriculum.html">Curriculum</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="resources.html">Resources</a>
+        <a href="ethics.html">Ethics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-header">
+      <h1>Essential Tools</h1>
+      <p>Learn tools after you understand the underlying concepts. This list prioritizes what professionals actually use and a sensible order for beginners.</p>
+    </div>
+
+    <div class="container">
+      <div class="content-block">
+        <div class="warning">
+          <strong>Authorized use only.</strong> Every tool below is for systems you own or have explicit written permission to test.
+        </div>
+      </div>
+
+      <div class="content-block">
+        <h2>Beginner Priority Order</h2>
+        <ol>
+          <li><strong>Linux command line + Bash</strong> — foundation for almost everything</li>
+          <li><strong>Wireshark</strong> — see traffic, understand protocols</li>
+          <li><strong>Nmap</strong> — host and service discovery</li>
+          <li><strong>Burp Suite Community</strong> (or ZAP / Caido) — web proxy and testing</li>
+          <li><strong>Netcat</strong> — versatile networking utility</li>
+          <li>Then expand into password tools, vulnerability scanners, and frameworks as needed</li>
+        </ol>
+      </div>
+
+      <div class="content-block">
+        <h2>By Category</h2>
+
+        <h3>Reconnaissance & Scanning</h3>
+        <ul>
+          <li><strong>Nmap</strong> — network discovery and port/service scanning</li>
+          <li><strong>Masscan / RustScan</strong> — fast large-scale scanning (use carefully and legally)</li>
+          <li><strong>Amass, theHarvester, Recon-ng</strong> — OSINT and subdomain enumeration</li>
+          <li><strong>Shodan / Censys</strong> — internet-wide device search (public data)</li>
+        </ul>
+
+        <h3>Web Application Testing</h3>
+        <ul>
+          <li><strong>Burp Suite</strong> — industry standard proxy and toolkit</li>
+          <li><strong>OWASP ZAP</strong> — free alternative proxy and scanner</li>
+          <li><strong>ffuf, Gobuster, dirsearch</strong> — content discovery / fuzzing</li>
+          <li><strong>sqlmap</strong> — automated SQL injection testing (lab only)</li>
+          <li><strong>Nuclei</strong> — template-based vulnerability scanning</li>
+        </ul>
+
+        <h3>Password & Credential Attacks</h3>
+        <ul>
+          <li><strong>Hashcat</strong> — high-performance hash cracking</li>
+          <li><strong>John the Ripper</strong> — flexible password cracker</li>
+          <li><strong>Hydra / Medusa</strong> — online brute-force (strictly controlled labs)</li>
+        </ul>
+
+        <h3>Exploitation Frameworks & Post-Exploitation</h3>
+        <ul>
+          <li><strong>Metasploit Framework</strong> — exploit development and known vulnerability testing in labs</li>
+          <li>Modern C2 frameworks exist; study them only in authorized red-team or lab contexts</li>
+        </ul>
+
+        <h3>Wireless</h3>
+        <ul>
+          <li><strong>Aircrack-ng suite</strong> — Wi-Fi auditing (own networks or authorized only)</li>
+        </ul>
+
+        <h3>Forensics & Analysis</h3>
+        <ul>
+          <li><strong>Volatility</strong> — memory forensics</li>
+          <li><strong>Autopsy / The Sleuth Kit</strong> — disk forensics</li>
+          <li><strong>Wireshark</strong> — deep packet inspection</li>
+        </ul>
+
+        <h3>Reporting & Utility</h3>
+        <ul>
+          <li>Markdown / documentation tools for reports</li>
+          <li>Screenshot and evidence handling practices</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Learning Advice</h2>
+        <ul>
+          <li>Do not collect tools without understanding them. One tool mastered is better than twenty installed.</li>
+          <li>Read official documentation and man pages.</li>
+          <li>Practice on intentionally vulnerable systems and CTF platforms.</li>
+          <li>Keep a personal lab notebook of commands and findings.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Educational resource only. Always obtain written permission before testing any system.</p>
+      <p>&copy; 2026 Ethical Hacking Classes · <a href="https://github.com/ram133/ethical-hacking-classes">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
