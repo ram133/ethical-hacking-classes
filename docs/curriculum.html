@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum & Roadmap | Ethical Hacking Classes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Ethical<span>Hacking</span>Classes</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="curriculum.html" class="active">Curriculum</a>
+        <a href="tools.html">Tools</a>
+        <a href="resources.html">Resources</a>
+        <a href="ethics.html">Ethics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-header">
+      <h1>Curriculum & Learning Roadmap</h1>
+      <p>A practical phase-by-phase path from absolute beginner to job-ready ethical hacker / penetration tester. Adjust timelines to your pace.</p>
+    </div>
+
+    <div class="container">
+      <div class="content-block">
+        <div class="note">
+          <strong>Core principle:</strong> Master concepts before tools. Practice only in legal labs and systems you are authorized to test.
+        </div>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 0 — Mindset & Ethics (1 week)</h2>
+        <ul>
+          <li>Understand the difference between ethical hacking, penetration testing, red teaming, and criminal activity.</li>
+          <li>Study rules of engagement, scope, and written authorization.</li>
+          <li>Learn responsible disclosure and bug bounty program rules.</li>
+          <li>Review relevant computer crime laws in your jurisdiction.</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 1 — Foundations (4–8 weeks)</h2>
+        <h3>Networking</h3>
+        <ul>
+          <li>OSI and TCP/IP models</li>
+          <li>IP addressing, subnets, ports, common protocols (HTTP/S, DNS, SMTP, SMB, SSH)</li>
+          <li>Packet analysis basics with Wireshark</li>
+        </ul>
+        <h3>Operating Systems</h3>
+        <ul>
+          <li>Linux command line fluency (file system, permissions, processes, networking tools)</li>
+          <li>Windows fundamentals (users, services, PowerShell basics)</li>
+          <li>Virtualization: set up VirtualBox/VMware and a Kali Linux VM</li>
+        </ul>
+        <h3>Scripting</h3>
+        <ul>
+          <li>Bash basics for automation</li>
+          <li>Python fundamentals (requests, sockets, simple parsers)</li>
+          <li>Optional: introductory PowerShell and JavaScript (for web context)</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 2 — Security Fundamentals (2–4 weeks)</h2>
+        <ul>
+          <li>CIA triad, risk, threats, vulnerabilities, and controls</li>
+          <li>Authentication, authorization, encryption, hashing, PKI overview</li>
+          <li>Common attack categories and defensive concepts</li>
+          <li>Introduction to threat modeling</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 3 — Reconnaissance & Scanning (3–5 weeks)</h2>
+        <ul>
+          <li>Passive recon / OSINT (WHOIS, DNS, search engines, public sources)</li>
+          <li>Active scanning with Nmap (host discovery, port/service detection, basic scripts)</li>
+          <li>Service enumeration (HTTP, SMB, SNMP, etc.)</li>
+          <li>Vulnerability scanning concepts (OpenVAS / Nessus style tools in lab)</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 4 — Web Application Security (4–8 weeks)</h2>
+        <ul>
+          <li>HTTP mechanics, cookies, sessions, authentication flows</li>
+          <li>OWASP Top 10 (current version) — understand each category deeply</li>
+          <li>Hands-on: SQL injection, XSS, CSRF, access control issues, SSRF concepts</li>
+          <li>Proxy tools: Burp Suite Community or alternatives (Caido, ZAP)</li>
+          <li>Practice on PortSwigger Web Security Academy and intentionally vulnerable apps (DVWA, Juice Shop) in your lab</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 5 — System & Network Exploitation (Labs Only) (4–8 weeks)</h2>
+        <ul>
+          <li>Password attacks (online/offline concepts, Hashcat/John in lab)</li>
+          <li>Privilege escalation on Linux and Windows (lab machines)</li>
+          <li>Introduction to Metasploit Framework for known vulnerabilities in controlled environments</li>
+          <li>Post-exploitation concepts and detection awareness</li>
+          <li>Writing clear findings and remediation recommendations</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 6 — Professional Skills & Reporting (2–4 weeks)</h2>
+        <ul>
+          <li>Penetration testing methodology (PTES, OSSTMM concepts, or similar)</li>
+          <li>Scoping, rules of engagement, and documentation</li>
+          <li>Writing professional reports with severity, impact, and fixes</li>
+          <li>Building a portfolio of sanitized lab write-ups</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Phase 7 — Specialization & Emerging Topics (ongoing)</h2>
+        <ul>
+          <li><strong>Active Directory</strong> — common attack paths in lab environments</li>
+          <li><strong>Cloud security</strong> — AWS/Azure/GCP misconfigurations and IAM</li>
+          <li><strong>API security</strong></li>
+          <li><strong>AI / LLM security</strong> — prompt injection, OWASP Top 10 for LLMs, model risks</li>
+          <li>Wireless, mobile, or hardware tracks as interest dictates</li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>Suggested Certification Progression</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Certifications</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Entry</td>
+                <td>CompTIA Security+, ISC2 CC (free), eJPT</td>
+              </tr>
+              <tr>
+                <td>Intermediate</td>
+                <td>CompTIA PenTest+, CEH (knowledge + practical), PNPT</td>
+              </tr>
+              <tr>
+                <td>Advanced / Practical</td>
+                <td>OSCP, CPTS (HTB), OSWE, specialized SANS/GIAC as needed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Choose certifications that match your career goal (consulting, internal red team, bug bounty, etc.). Practical, hands-on certs are highly valued.</p>
+      </div>
+
+      <div class="content-block">
+        <h2>Realistic Timeline</h2>
+        <p>Part-time (10–15 hrs/week): 9–18 months to solid intermediate skills and first practical cert. Full-time focused study can compress this significantly. Consistency and lab practice matter more than speed.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Educational resource only. Always obtain written permission before testing any system.</p>
+      <p>&copy; 2026 Ethical Hacking Classes · <a href="https://github.com/ram133/ethical-hacking-classes">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
