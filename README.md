@@ -2,14 +2,15 @@
 
 **A modern, structured learning resource for ethical hacking and penetration testing — 2026 edition.**
 
-This repository is a free educational hub for learning **authorized**, legal ethical hacking. It includes a full learning roadmap, curated resources, tool overviews, lab recommendations, certification guidance, and a clean website hosted via GitHub Pages.
+Free educational hub for **authorized**, legal ethical hacking. Full learning roadmap, curated resources, tool overviews, lab recommendations, certification guidance, and a clean website.
 
-> **Important**: All techniques and tools discussed here are for educational purposes and use **only** on systems you own or have explicit written permission to test. Unauthorized access is illegal.
+> **Important**: All techniques and tools are for educational purposes and use **only** on systems you own or have explicit written permission to test. Unauthorized access is illegal.
 
 ## 🌐 Live Website
 
-Enable GitHub Pages (Settings → Pages → Source: Deploy from a branch → main / docs) to view the site at:  
 **https://ram133.github.io/ethical-hacking-classes/**
+
+> If the root still shows the README, set GitHub Pages to **branch `main` + folder `/docs`** in repo Settings → Pages.
 
 ## 📚 What's Inside
 
@@ -34,8 +35,6 @@ Enable GitHub Pages (Settings → Pages → Source: Deploy from a branch → mai
 6. **Reporting & Professional Skills**
 7. **Specialization** — Cloud, Active Directory, AI security, red teaming
 
-See the full curriculum on the website or in the `docs/` folder.
-
 ## ⚖️ Ethics First
 
 - Always obtain **written authorization** before testing any system.
@@ -45,25 +44,43 @@ See the full curriculum on the website or in the `docs/` folder.
 
 ## 🚀 Getting Started
 
-1. Read the Ethics section thoroughly.
-2. Set up a safe home lab (VirtualBox or VMware + Kali Linux + vulnerable practice VMs such as Metasploitable).
-3. Follow the phased roadmap on the website.
-4. Practice on the platforms listed in the resources section.
-5. Document everything you learn — build a portfolio of lab reports.
+1. Read the [Ethics](https://ram133.github.io/ethical-hacking-classes/ethics.html) page.
+2. Set up a safe home lab (VirtualBox/VMware + Kali Linux + vulnerable practice VMs).
+3. Follow the [Curriculum](https://ram133.github.io/ethical-hacking-classes/curriculum.html).
+4. Practice on platforms listed in [Resources](https://ram133.github.io/ethical-hacking-classes/resources.html).
+5. Document everything — build a portfolio of lab reports.
+
+## 📾 Telegram Bot (Coming)
+
+A Telegram robot is planned to deliver lessons, daily tips, lab reminders, and quick quizzes from this curriculum. See `bot/` for structure and content feeds the bot can use.
+
+## ☁️ Cloudflare Worker (Optional)
+
+An example Worker is included under `cloudflare/` that can serve a lightweight API or redirect for the project. Deploy it on your existing Cloudflare account if desired.
 
 ## 📁 Repository Structure
 
 ```
 ethical-hacking-classes/
 ├── README.md
-├── docs/                  # GitHub Pages site source
+├── LICENSE
+├── docs/                  # GitHub Pages site
 │   ├── index.html
 │   ├── styles.css
 │   ├── curriculum.html
 │   ├── tools.html
 │   ├── resources.html
-│   └── ethics.html
-└── LICENSE
+│   ├── ethics.html
+│   ├── faq.html
+│   └── sitemap.xml
+├── bot/                   # Telegram bot content & structure
+│   ├── README.md
+│   ├── lessons.json
+│   └── commands.md
+├── cloudflare/            # Example Worker
+│   └── worker.js
+└── .github/
+    └── FUNDING.yml (optional)
 ```
 
 ## 🤝 Contributing
@@ -72,7 +89,7 @@ Suggestions for updated resources, new free labs, or clarifications are welcome 
 
 ## 📜 License
 
-This educational material is released under the MIT License. Use freely for learning and teaching.
+MIT License. Use freely for learning and teaching.
 
 ---
 
