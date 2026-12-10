@@ -12,6 +12,14 @@ Free educational hub for **authorized**, legal ethical hacking. Full learning ro
 
 > If the root still shows the README, set GitHub Pages to **branch `main` + folder `/docs`** in repo Settings → Pages.
 
+## 💬er Telegram Bot
+
+**[@ethical_hacking_classes_bot](https://t.me/ethical_hacking_classes_bot)**
+
+Commands: `/start` `/ethics` `/roadmap` `/tools` `/labs` `/certs` `/daily` `/resources` `/help`
+
+The bot is configured (name, description, command menu). To make it reply, deploy the Cloudflare Worker in `cloudflare/telegram-worker.js` and set the webhook (see that file). Store the bot token only as a Cloudflare secret named `TELEGRAM_BOT_TOKEN` — never commit the token.
+
 ## 📚 What's Inside
 
 | Section | Description |
@@ -50,13 +58,12 @@ Free educational hub for **authorized**, legal ethical hacking. Full learning ro
 4. Practice on platforms listed in [Resources](https://ram133.github.io/ethical-hacking-classes/resources.html).
 5. Document everything — build a portfolio of lab reports.
 
-## 📾 Telegram Bot (Coming)
+## ☁️ Cloudflare Worker
 
-A Telegram robot is planned to deliver lessons, daily tips, lab reminders, and quick quizzes from this curriculum. See `bot/` for structure and content feeds the bot can use.
+- `cloudflare/worker.js` — lightweight API / redirects
+- `cloudflare/telegram-worker.js` — **full Telegram bot** (commands + ethics guardrails)
 
-## ☁️ Cloudflare Worker (Optional)
-
-An example Worker is included under `cloudflare/` that can serve a lightweight API or redirect for the project. Deploy it on your existing Cloudflare account if desired.
+Deploy the telegram worker, set secret `TELEGRAM_BOT_TOKEN`, then set the webhook to `https://YOUR_WORKER.workers.dev/telegram`.
 
 ## 📁 Repository Structure
 
@@ -64,23 +71,10 @@ An example Worker is included under `cloudflare/` that can serve a lightweight A
 ethical-hacking-classes/
 ├── README.md
 ├── LICENSE
+├── CONTRIBUTING.md
 ├── docs/                  # GitHub Pages site
-│   ├── index.html
-│   ├── styles.css
-│   ├── curriculum.html
-│   ├── tools.html
-│   ├── resources.html
-│   ├── ethics.html
-│   ├── faq.html
-│   └── sitemap.xml
-├── bot/                   # Telegram bot content & structure
-│   ├── README.md
-│   ├── lessons.json
-│   └── commands.md
-├── cloudflare/            # Example Worker
-│   └── worker.js
-└── .github/
-    └── FUNDING.yml (optional)
+├── bot/                   # lessons.json + command docs
+└── cloudflare/            # Workers (API + Telegram bot)
 ```
 
 ## 🤝 Contributing
