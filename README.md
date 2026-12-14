@@ -1,10 +1,20 @@
 # Ethical Hacking Classes
 
-**A modern, structured learning resource for ethical hacking and penetration testing — 2026 edition.**
+**A modern, structured learning resource for ethical hacking and penetration testing — 2026 edition.**  
+Free educational hub. 100% free infrastructure.
 
 Free educational hub for **authorized**, legal ethical hacking. Full learning roadmap, curated resources, tool overviews, lab recommendations, certification guidance, and a clean website.
 
 > **Important**: All techniques and tools are for educational purposes and use **only** on systems you own or have explicit written permission to test. Unauthorized access is illegal.
+
+**Live Website:** https://ram133.github.io/ethical-hacking-classes/  
+**Telegram Bot:** [@ethical_hacking_classes_bot](https://t.me/ethical_hacking_classes_bot)  
+**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Start Here](https://github.com/ram133/start-here) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
+
+[![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2Fethical--hacking--classes-22d3ee)](https://ram133.github.io/ethical-hacking-classes/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> Star this repo if the free curriculum helps you. Share it with learners who want to do security the right way.
 
 ## 🌐 Live Website
 
@@ -12,13 +22,13 @@ Free educational hub for **authorized**, legal ethical hacking. Full learning ro
 
 > If the root still shows the README, set GitHub Pages to **branch `main` + folder `/docs`** in repo Settings → Pages.
 
-## 💬er Telegram Bot
+## 💬 Telegram Bot
 
 **[@ethical_hacking_classes_bot](https://t.me/ethical_hacking_classes_bot)**
 
 Commands: `/start` `/ethics` `/roadmap` `/tools` `/labs` `/certs` `/daily` `/resources` `/help`
 
-The bot is configured (name, description, command menu). To make it reply, deploy the Cloudflare Worker in `cloudflare/telegram-worker.js` and set the webhook (see that file). Store the bot token only as a Cloudflare secret named `TELEGRAM_BOT_TOKEN` — never commit the token.
+The bot is configured (name, description, command menu). To make it reply, deploy the Cloudflare Worker in `cloudflare/telegram-worker.js` and set the webhook (see that file). Store the bot token only as a Cloudflare secret named `TELEGRAM_BOT_TOKEN` — never commit the token. (Cloudflare free tier is fine.)
 
 ## 📚 What's Inside
 
@@ -87,4 +97,5 @@ MIT License. Use freely for learning and teaching.
 
 ---
 
-**Built for learners who want to defend systems by understanding how they can be attacked — the right way.**
+**Built for learners who want to defend systems by understanding how they can be attacked — the right way.**  
+Part of the free [Digital Factory](https://github.com/ram133/digital_factory) ecosystem. Free infrastructure only.
