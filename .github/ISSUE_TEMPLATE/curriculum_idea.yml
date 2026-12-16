@@ -1,0 +1,35 @@
+name: Curriculum / Lab Idea
+description: Suggest a free topic, lab, or resource for the ethical hacking classes
+title: "[Curriculum] "
+labels: ["curriculum", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a free educational topic, lab, tool, or certification path for the 2026 ethical hacking curriculum.
+        Must remain free and educational.
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or Lab Name
+      placeholder: e.g. Free Web App Security Lab
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - Certification path
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & free resources
+      placeholder: What should be covered? Any free tools or labs?
+    validations:
+      required: true
